@@ -1,0 +1,89 @@
+ Write Only Syntax (No Explanation Required)
+
+
+1️⃣ Write syntax to create a React Functional Component.
+> function MyComponent() {
+  return (
+    <div>
+      <h1>Hello World</h1>
+    </div>
+  );
+}
+
+export default MyComponent;
+
+
+2️⃣ Write syntax of `useState`.
+> import { useState } from "react";
+
+const [state, setState] = useState(initialValue);
+
+
+3️⃣ Write syntax of `useEffect`.
+> import { useEffect } from "react";
+
+useEffect(() => {
+  // side effect code
+});
+
+
+4️⃣ Write syntax of `useEffect` with dependency array.
+> useEffect(() => {
+  // code runs when dependency changes
+}, [dependency]);
+
+
+5️⃣ Write syntax of `useEffect` that runs only once.
+> useEffect(() => {
+  // code runs only once
+}, []);
+
+
+6️⃣ Write syntax to install and setup React Router.
+> npm install react-router-dom
+
+
+7️⃣ Write basic routing setup using `BrowserRouter`, `Routes`, and `Route`.
+> import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Home from "./Home";
+import About from "./About";
+
+function App() {
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+      </Routes>
+    </BrowserRouter>
+  );
+}
+
+export default App;
+
+
+8️⃣ Write syntax for navigation using `Link`.
+> import { Link } from "react-router-dom";
+
+<Link to="/">Home</Link>
+<Link to="/about">About</Link>
+
+
+9️⃣ Write syntax to get route parameter using `useParams`.
+> import { useParams } from "react-router-dom";
+
+function Course() {
+  const { id } = useParams();
+
+  return <h1>Course ID: {id}</h1>;
+}
+
+
+🔟 Write syntax for conditional rendering using ternary operator in JSX.
+> import { useParams } from "react-router-dom";
+
+function Course() {
+  const { id } = useParams();
+
+  return <h1>Course ID: {id}</h1>;
+}
